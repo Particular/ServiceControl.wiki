@@ -1,4 +1,4 @@
-### Configuring ServiceControl for using non-MSMQ Transports:
+### Configuring ServiceControl to use non-MSMQ Transports:
 
 Here are the instructions on how to configure Pulse to use RabbitMQ.
 
