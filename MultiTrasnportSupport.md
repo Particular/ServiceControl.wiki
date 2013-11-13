@@ -1,0 +1,19 @@
+### Configuring ServiceControl for using non-MSMQ Transports:
+
+Here are the instructions on how to configure Pulse to use RabbitMQ.
+
+1. Download this zip file for the relevant transport (e.g. RabbitMQ from https://s3.amazonaws.com/Service.Control/RabbitMQ.zip)
+* Stop the ServiceControl service (from an admin cmd line, run "net stop Particular.ServiceControl")
+* Unzip the file content to C:\Program Files (x86)\Particular Software\ServiceControl (assuming you used the default install location)
+* Open ServiceControl.dll.config in notepad and locate: 
+```
+<connectionStrings>
+    <add name="NServiceBus/Transport" connectionString="type connection string here" />
+  </connectionStrings>
+```
+* Update the ```"type connection string here"``` text above with the correct connection string for your transport
+* Save ServiceControl.dll.config
+* Start the ServiceControl service (from an admin cmd line, run "net start Particular.ServiceControl")
+* Ensure Particular.ServiceControl windows service has started and functioning properly (try to access the main HTTP API URI exposed by ServiceControl, e.g. do an HTTP GET on http://localhost:33333/api
+
+**Inform [ServicePulse Beta team](pulsebeta@nservicebus.com) of any issues**
