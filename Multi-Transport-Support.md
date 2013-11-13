@@ -12,11 +12,11 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
 ```
 <connectionStrings>
     <add name="NServiceBus/Transport" connectionString="type connection string here" />
-  </connectionStrings>
+</connectionStrings>
 ```
 * Update the ```"type connection string here"``` text above with the correct connection string for your transport
 * Save ServiceControl.dll.config
 * Start the ServiceControl service (from an admin cmd line, run "net start Particular.ServiceControl")
-* Ensure Particular.ServiceControl windows service has started and functioning properly (try to access the main HTTP API URI exposed by ServiceControl, e.g. do an HTTP GET on http://localhost:33333/api
+* Ensure Particular.ServiceControl windows service has started and functioning properly (try to access the main HTTP API URI exposed by ServiceControl, e.g. do an HTTP GET on [http://localhost:33333/api](http://localhost:33333/api)
 
 **Inform [ServicePulse Beta team](mailto:pulsebeta@nservicebus.com) of any issues**
