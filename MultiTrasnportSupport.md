@@ -4,7 +4,7 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
 
 1. Download this zip file for the relevant transport:
    * [RabbitMQ](https://s3.amazonaws.com/Service.Control/RabbitMQ.zip)
-   * ActiveMQ](https://s3.amazonaws.com/Service.Control/ActiveMQ.zip)
+   * [ActiveMQ](https://s3.amazonaws.com/Service.Control/ActiveMQ.zip)
    * [SQL Server](https://s3.amazonaws.com/Service.Control/SqlServer.zip)
 * Stop the ServiceControl service (from an admin cmd line, run "net stop Particular.ServiceControl")
 * Unzip the file content to C:\Program Files (x86)\Particular Software\ServiceControl (assuming you used the default install location)
