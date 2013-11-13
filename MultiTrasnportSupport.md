@@ -16,4 +16,4 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
 * Start the ServiceControl service (from an admin cmd line, run "net start Particular.ServiceControl")
 * Ensure Particular.ServiceControl windows service has started and functioning properly (try to access the main HTTP API URI exposed by ServiceControl, e.g. do an HTTP GET on http://localhost:33333/api
 
-**Inform [ServicePulse Beta team](pulsebeta@nservicebus.com) of any issues**
+**Inform [ServicePulse Beta team](mailto:pulsebeta@nservicebus.com) of any issues**
