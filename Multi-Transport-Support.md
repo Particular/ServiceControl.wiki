@@ -25,9 +25,11 @@ NOTE: If you are using RabbitMQ version 3.0.4, use Rabbit.Client version 3.0.4 i
       * Open a command line with administrator privileges
       * Run the following command: ```NServiceBus.Host.exe -uninstall -serviceName="Particular.ServiceControl"```
       * Re-Install the ServiceControl service by running: 
+
 ```
 NServiceBus.Host.exe -install -serviceName="Particular.ServiceControl" -displayName="Particular ServiceControl" -description="Particular Software ServiceControl for NServiceBus (version 1.0.0)"
 ``` 
+
       * Start the ServiceControl serviceby running: ```"net start Particular.ServiceControl"```
       * Ensure Particular.ServiceControl windows service has started and is functioning properly (try to access the main HTTP API URI exposed by ServiceControl, e.g. do an HTTP GET on [http://localhost:33333/api](http://localhost:33333/api)
 
