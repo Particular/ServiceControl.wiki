@@ -8,7 +8,7 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
    * [SQL Server](https://s3.amazonaws.com/Service.Control/SqlServer.zip)
    * [Windows Azure Storage Queues](https://s3.amazonaws.com/Service.Control/WindowsAzureStorageQueues.zip)
    * [Windows Azure ServiceBus](https://s3.amazonaws.com/Service.Control/WindowsAzureServiceBus.zip)
-* Stop the ServiceControl service (from an admin cmd line, run "net stop Particular.ServiceControl")
+* Stop the ServiceControl service (from an admin cmd line, run ```net stop Particular.ServiceControl```)
 * Unzip the file content to C:\Program Files (x86)\Particular Software\ServiceControl (assuming you used the default install location)
 * Open ServiceControl.dll.config in notepad and locate:    
    ```
