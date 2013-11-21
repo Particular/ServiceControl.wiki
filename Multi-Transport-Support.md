@@ -20,8 +20,11 @@ NOTE: If you are using RabbitMQ version 3.0.4, use Rabbit.Client version 3.0.4 i
 ```
 * Update the ```"type connection string here"``` text above with the correct connection string for your transport
 * Save ServiceControl.dll.config
-* To create the necessary queues for ServiceControl in the desired transport, from an admin cmd line where ServiceControl is installed, run
+* The necessary queues for ServiceControl in the desired transport needs to be created. To do this from an admin cmd line where ServiceControl is installed, first uninstall the existing service by running:
 
+***NServiceBus.Host.exe -uninstall -serviceName="Particular.ServiceControl"***
+
+Then install the service by running:
 ***NServiceBus.Host.exe -install -serviceName="Particular.ServiceControl" -displayName="Particular ServiceControl" -description="Particular Software ServiceControl for NServiceBus (version 1.0.0)"***
  
 * Start the ServiceControl service (from an admin cmd line, run "net start Particular.ServiceControl")
