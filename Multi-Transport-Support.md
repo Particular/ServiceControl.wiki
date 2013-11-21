@@ -3,7 +3,7 @@
 Here are the instructions on how to configure Pulse to use RabbitMQ.
 
 1. Download this zip file for the relevant transport:
-   * [RabbitMQ](https://s3.amazonaws.com/Service.Control/RabbitMQ.zip)
+   * [RabbitMQ](https://s3.amazonaws.com/Service.Control/RabbitMQ.zip) (see [notes](rabbitmq))
    * [ActiveMQ](https://s3.amazonaws.com/Service.Control/ActiveMQ.zip)
    * [SQL Server](https://s3.amazonaws.com/Service.Control/SqlServer.zip)
    * [Windows Azure Storage Queues](https://s3.amazonaws.com/Service.Control/WindowsAzureStorageQueues.zip)
@@ -37,7 +37,6 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
 
 ### Notes:
 
-<a href=#rabbitmq>
 #### RabbitMQ:
 * If you are using RabbitMQ version 3.0.4, use Rabbit.Client version 3.0.4 instead of the attached which is version 3.2.1.0
 
