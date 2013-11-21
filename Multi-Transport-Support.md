@@ -9,7 +9,7 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
    * [Windows Azure Storage Queues](https://s3.amazonaws.com/Service.Control/WindowsAzureStorageQueues.zip)
    * [Windows Azure ServiceBus](https://s3.amazonaws.com/Service.Control/WindowsAzureServiceBus.zip)
 
-NOTE: If you are using RabbitMQ version 3.0.4, use Rabbit.Client version 3.0.4 instead of the attached which is version 3.2.1.0
+
 * Stop the ServiceControl service (from an admin cmd line, run "net stop Particular.ServiceControl")
 * Unzip the file content to C:\Program Files (x86)\Particular Software\ServiceControl (assuming you used the default install location)
 * Open ServiceControl.dll.config in notepad and locate: 
@@ -34,5 +34,11 @@ NOTE: If you are using RabbitMQ version 3.0.4, use Rabbit.Client version 3.0.4 i
 
       * Start the ServiceControl service by running: ```"net start Particular.ServiceControl"```
       * Ensure Particular.ServiceControl windows service has started and is functioning properly (try to access the main HTTP API URI exposed by ServiceControl, e.g. do an HTTP GET on [http://localhost:33333/api](http://localhost:33333/api)
+
+### Notes:
+
+<a href=#rabbitmq>
+#### RabbitMQ:
+* If you are using RabbitMQ version 3.0.4, use Rabbit.Client version 3.0.4 instead of the attached which is version 3.2.1.0
 
 **Inform [ServicePulse Beta team](mailto:pulsebeta@nservicebus.com) of any issues**
