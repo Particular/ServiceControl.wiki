@@ -1,15 +1,13 @@
 ### Configuring ServiceControl to use non-MSMQ Transports:
 
-Here are the instructions on how to configure Pulse to use RabbitMQ.
-
-1. Download this zip file for the relevant transport:
-   * [RabbitMQ](https://s3.amazonaws.com/Service.Control/RabbitMQ.zip) (see [notes](#rabbitmq))
-   * [ActiveMQ](https://s3.amazonaws.com/Service.Control/ActiveMQ.zip)
-   * [SQL Server](https://s3.amazonaws.com/Service.Control/SqlServer.zip)
-   * [Windows Azure Storage Queues](https://s3.amazonaws.com/Service.Control/WindowsAzureStorageQueues.zip)
-   * [Windows Azure ServiceBus](https://s3.amazonaws.com/Service.Control/WindowsAzureServiceBus.zip)
+1. Download this NuGet for the relevant transport including any dependencies:
+   * [RabbitMQ](https://www.nuget.org/packages/NServiceBus.RabbitMQ/)
+   * [ActiveMQ](https://www.nuget.org/packages/NServiceBus.ActiveMQ/)
+   * [SQL Server](https://www.nuget.org/packages/NServiceBus.SqlServer/)
+   * [Windows Azure Storage Queues](https://www.nuget.org/packages/NServiceBus.Azure/)
+   * [Windows Azure ServiceBus](https://www.nuget.org/packages/NServiceBus.Azure/)
 * Stop the ServiceControl service (from an admin cmd line, run ```net stop Particular.ServiceControl```)
-* Unzip the file content to ```C:\Program Files (x86)\Particular Software\ServiceControl``` (assuming you used the default install location)
+used the default install location)
 * Open ServiceControl.dll.config in notepad and locate:    
    ```
    <connectionStrings>
@@ -17,6 +15,11 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
    </connectionStrings>
    ```
 * Update the ```"type connection string here"``` text above with the correct connection string for your transport
+* To use the new transport locate:    
+   ```
+    <add key="ServiceControl/TransportType" value="Fully qualified type name of your transport here" />
+   ```
+* Update the ```"ully qualified type name of your transport here"``` text above with the type for your transport. Eg for RabbitMQ it should be ```NServiceBus.RabbitMQ, NServiceBus.Transports.RabbitMQ```
 * Save ServiceControl.dll.config
 * The necessary queues for ServiceControl in the desired transport need to be created. This can be done by uninstalling and re-installing the ServiceControl service.
    * To uninstall the ServiceControl service, from a command line with administrator privileges, run the following command: 
@@ -34,8 +37,5 @@ Here are the instructions on how to configure Pulse to use RabbitMQ.
 
 ### Notes:
 
-<a name="rabbitmq"></a>
-#### RabbitMQ:
-* If you are using RabbitMQ version 3.0.4, use Rabbit.Client version 3.0.4 instead of the attached which is version 3.2.1.0
 
 **Inform [ServicePulse Beta team](mailto:pulsebeta@nservicebus.com) of any issues**
