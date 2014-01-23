@@ -19,7 +19,7 @@ used the default install location)
    ```
     <add key="ServiceControl/TransportType" value="Fully qualified type name of your transport here" />
    ```
-* Update the ```"ully qualified type name of your transport here"``` text above with the type for your transport. Eg for RabbitMQ it should be ```NServiceBus.RabbitMQ, NServiceBus.Transports.RabbitMQ```
+* Update the ```"Fully qualified type name of your transport here"``` text above with the type for your transport. Eg for RabbitMQ it should be ```NServiceBus.RabbitMQ, NServiceBus.Transports.RabbitMQ```
 * Save ServiceControl.dll.config
 * The necessary queues for ServiceControl in the desired transport need to be created. This can be done by uninstalling and re-installing the ServiceControl service.
    * To uninstall the ServiceControl service, from a command line with administrator privileges, run the following command: 
@@ -34,8 +34,5 @@ used the default install location)
 
    * Start the ServiceControl service by running: ```"net start Particular.ServiceControl"```
    * Ensure Particular.ServiceControl windows service has started and is functioning properly (try to access the main HTTP API URI exposed by ServiceControl, e.g. do an HTTP GET on [http://localhost:33333/api](http://localhost:33333/api)
-
-### Notes:
-
 
 **Inform [ServicePulse Beta team](mailto:pulsebeta@nservicebus.com) of any issues**
