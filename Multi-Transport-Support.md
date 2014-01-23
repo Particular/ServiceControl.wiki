@@ -1,6 +1,6 @@
 ### Configuring ServiceControl to use non-MSMQ Transports:
 
-1. Download this NuGet for the relevant transport including any dependencies:
+1. Download this NuGet for the relevant transport including any dependencies and put the dlls in the ServiceControl bin folder: (```C:\Program Files (x86)\Particular Software\ServiceControl```)
    * [RabbitMQ](https://www.nuget.org/packages/NServiceBus.RabbitMQ/)
    * [ActiveMQ](https://www.nuget.org/packages/NServiceBus.ActiveMQ/)
    * [SQL Server](https://www.nuget.org/packages/NServiceBus.SqlServer/)
