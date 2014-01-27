@@ -1,8 +1,8 @@
 ### Configuring ServiceControl to use non-MSMQ Transports:
 
-## moved to:
-### https://github.com/Particular/docs.particular.net/blob/master/Content/ServiceControl/multi-transport-support.md
-### http://docs.particular.net/servicecontrol/multi-transport-support
+#### moved to:
+##### https://github.com/Particular/docs.particular.net/blob/master/Content/ServiceControl/multi-transport-support.md
+##### http://docs.particular.net/servicecontrol/multi-transport-support
 
 <!--
 1. Download this NuGet for the relevant transport including any dependencies and put the dlls in the ServiceControl bin folder: (```C:\Program Files (x86)\Particular Software\ServiceControl```)
